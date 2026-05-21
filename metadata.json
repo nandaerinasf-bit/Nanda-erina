@@ -1,0 +1,6 @@
+{
+  "name": "RSCM Mobile Web Dashboard",
+  "description": "Dashboard Pelayanan Terpadu for RSUPN Dr. Cipto Mangunkusumo under Ministry of Health (Kemenkes RI)",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
